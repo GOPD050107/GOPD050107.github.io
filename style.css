@@ -40,6 +40,7 @@ section { padding: 56px 0; }
 .article figure img { border: 1px solid var(--line); }
 .lead { font-size: 20px; }
 .small { max-width: 260px; }
+.medium { max-width: 573px; }
 .article ol { padding-left: 24px; }
 table { border-collapse: collapse; width: 100%; margin: 20px 0; }
 caption { margin: 0 0 6px; }
