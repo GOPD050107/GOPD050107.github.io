@@ -1,140 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David G. Puga | Engineering Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>David G. Puga | Engineering portfolio</title>
+<meta name="description" content="Engineering portfolio of David G. Puga: medical device projects, image analysis, battery research, work experience, skills and contact details.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">David G. Puga</div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#portfolio">Projects</a></li>
-                <li><a href="mailto:davidgopuga@gmail.com">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="intro"><div class="wrap">
+<div><h1>Biomaterials and electrical engineering student</h1>
+<p>I study at Alfred University and work as an R&amp;D intern at Baxter. I like building medical devices and the equipment to test them.</p>
+<p>My cuffless blood pressure design, PulseSleeve, was a finalist in the 2026 Medtronic/BMES Student Design Competition.</p></div>
+<figure><img src="assets/bmes-award.jpg" alt="David holding the PulseSleeve finalist certificate, standing with four other people"><figcaption>Receiving the finalist certificate at BMES 2026.</figcaption></figure>
+</div></section>
 
-    <main id="home">
-        <section id="hero">
-            <h1>Hello, I'm David.</h1>
-            <p>I am a Biomaterials and Electrical Engineering student and an Advanced EMT. I specialize in medical hardware design and digital environment testing. My work integrates active materials with computational models to build solid-state diagnostic devices. I focus on connecting physical hardware with continuous digital monitoring to build safer, more reliable medical devices.</p>
-        </section>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<article class="main"><a href="bp-monitor.html"><img src="assets/ps-device.png" alt="Drawing of the sleeve on an upper arm, from the side and in cross-section"></a><div><h3><a href="bp-monitor.html">PulseSleeve</a></h3><p>A sleeve for the upper arm that follows blood pressure without inflating a cuff. I designed the sensors, circuit and sleeve, and tested the algorithm on recorded ICU data.</p></div></article>
+<div class="grid">
+<article class=""><a href="test-bench.html"><img src="assets/bench-pump.jpg" alt="CAD model of a piston pump, chamber, valve and reservoir"></a><div><h3><a href="test-bench.html">Pulse test bench</a></h3><p>A pump that produces a repeatable artificial pulse, for testing pressure sensors. In design.</p></div></article>
+<article class=""><a href="myofiber.html"><img src="assets/myofiber-overlay.jpg" alt="Muscle cross-section with segmented fibers in color"></a><div><h3><a href="myofiber.html">Muscle fiber measurement</a></h3><p>Python code that outlines muscle fibers in microscope images and measures their size.</p></div></article>
+<article class=""><a href="pinns-research.html"><img src="assets/pinn-parity.png" alt="Predicted against calculated energy density"></a><div><h3><a href="pinns-research.html">Battery material screening</a></h3><p>A neural network that ranks possible battery cathode materials. Research with Dr. Kun Wang.</p></div></article>
+</div>
+<p>Smaller projects: <a href="fractography.html">fracture surfaces</a>, <a href="spectroscopy.html">infrared spectra of okra</a>, <a href="neuromorphic.html">spiking neuron models</a>, and a <a href="https://gopd050107.github.io/battery-class/index.html">battery testing lesson</a>.</p>
+</div></section>
 
-        <section id="portfolio">
-            <div class="grid-container">
-                
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="assets/bp-cad-inner-sleeve.png" alt="SolidWorks CAD of BP Sleeve" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Solid-State BP Monitor</h3>
-                        <div class="skill-tags">
-                            <span>AVR Assembly</span>
-                            <span>Analog Hardware</span>
-                            <span>Digital Testing</span>
-                        </div>
-                        <p>A continuous monitoring system breaking the sampling gap via active-material actuation and deterministic logic to replace pneumatic cuffs.</p>
-                        <a href="bp-monitor.html" class="btn">View Architecture</a>
-                    </div>
-                </div>
+<section id="experience" class="shade"><div class="wrap">
+<h2>Experience</h2>
+<div class="row"><p class="when">August 2026 to present</p><div><h3>R&amp;D Intern, Baxter</h3><p>I design parts in Creo, mold and test silicone prototypes, and build circuits that simulate vital signs.</p></div></div>
+<div class="row"><p class="when">June to December 2025</p><div><h3>Research Assistant, NSF Energy Storage Engine</h3><p>I trained models to screen battery materials and ran degradation tests on real cells.</p></div></div>
+<div class="row"><p class="when">September 2024 to May 2026</p><div><h3>Teaching and Lab Assistant, Alfred University</h3><p>I taught microprocessor and circuit labs, and made parts on the lathe and mill.</p></div></div>
+<div class="row"><p class="when">December 2024 to May 2026</p><div><h3>Volunteer EMT, Alfred Fire Department</h3><p>I hold the national Advanced EMT certification.</p></div></div>
+</div></section>
 
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="assets/pinn-parity-plot.png" alt="PINN Accuracy Plot" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Battery Discovery via PINNs</h3>
-                        <div class="skill-tags">
-                            <span>Python (PyTorch)</span>
-                            <span>Computational R&D</span>
-                            <span>Virtual Screening</span>
-                        </div>
-                        <p>High-throughput digital screening of 500,000+ compounds using Physics-Informed Neural Networks to predict energy density with 99.8% accuracy.</p>
-                        <a href="pinns-research.html" class="btn">Read Manuscript</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="assets/spectro-pca-cluster.png" alt="PCA Cluster Plot" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Computational Spectroscopy</h3>
-                        <div class="skill-tags">
-                            <span>PCA Analysis</span>
-                            <span>Signal Processing</span>
-                            <span>Scipy/Keras</span>
-                        </div>
-                        <p>Deconvolving complex FTIR spectra through computational patterns and digital preprocessing to predict antibacterial activity.</p>
-                        <a href="spectroscopy.html" class="btn">View Data Science</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="assets/fracto-glass-micrograph.png" alt="Fractography Micrograph" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Qualitative Fractography</h3>
-                        <div class="skill-tags">
-                            <span>Optical Microscopy</span>
-                            <span>Failure Analysis</span>
-                            <span>Ceramics</span>
-                        </div>
-                        <p>Analyzing fracture principles and microstructural impacts on failure modes in amorphous and polycrystalline materials.</p>
-                        <a href="fractography.html" class="btn">View Analysis</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="assets/neuro-lif-voltage-plot.png" alt="LIF Neuron Voltage Plot" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Neuromorphic Algorithms</h3>
-                        <div class="skill-tags">
-                            <span>Python (NumPy)</span>
-                            <span>Spiking Networks</span>
-                            <span>Bio-Sensing</span>
-                        </div>
-                        <p>Modeling biological neuron dynamics (LIF and STDP) to design power-efficient, event-driven hardware architectures.</p>
-                        <a href="neuromorphic.html" class="btn">View Algorithms</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-img-placeholder">
-                        <img src="battery-class/Picture1.jpg" alt="Interactive Presentation" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="card-content">
-                        <h3>Battery Degradation Demo</h3>
-                        <div class="skill-tags">
-                            <span>Interactive JS</span>
-                            <span>Technical Writing</span>
-                            <span>STEM Outreach</span>
-                        </div>
-                        <p>An interactive digital environment designed to communicate the complex physics of battery lifecycle and capacity fade.</p>
-                        <a href="battery-class/index.html" class="btn">Open Presentation</a>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 David G. Puga. All rights reserved.</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/davidgopuga" target="_blank">LinkedIn</a>
-            <a href="https://github.com/GOPD050107" target="_blank">GitHub</a>
-            <a href="mailto:davidgopuga@gmail.com">Email</a>
-        </div>
-    </footer>
+<section><div class="wrap">
+<h2>Education and skills</h2>
+<div class="row"><p class="when">Education</p><p>Alfred University, B.S. in Biomaterials Engineering and B.S. in Electrical Engineering, expected December 2027. GPA 3.58.</p></div>
+<div class="row"><p class="when">Design and making</p><p>Creo, SolidWorks, silicone molding, 3D printing, lathe, mill, welding</p></div>
+<div class="row"><p class="when">Electronics</p><p>KiCad, LTspice, Arduino, Teensy, soldering</p></div>
+<div class="row"><p class="when">Programming</p><p>C++, C, Python, MATLAB</p></div>
+<div class="row"><p class="when">Lab and quality</p><p>Electron and optical microscopy, FDA design controls, 21 CFR 820</p></div>
+<div class="row"><p class="when">Languages</p><p>English, Spanish</p></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
 </body>
 </html>

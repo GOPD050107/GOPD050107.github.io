@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muscle fiber measurement | David G. Puga</title>
+<meta name="description" content="Python code that outlines muscle fibers in microscope images and measures their size, with a sample result.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap article">
+<h1>Muscle fiber measurement</h1>
+<p>Muscle growth is often measured by the size of individual fibers. Outlining them by hand is slow, so I wrote code to do it.</p>
+<figure><img src="assets/myofiber-before-after.jpg" alt="Fiber walls above, the same area with colored fibers below"><figcaption>Top: the fiber walls. Bottom: the fibers the simpler method found. It missed some and merged others.</figcaption></figure>
+<p>I tried two approaches on 178 mouse muscle images: classical image processing and Cellpose, a pretrained neural network. Cellpose found about 1.7 times as many fibers.</p>
+<p>Some animals had 24 usable fibers and others had over 1,000. The code takes the same number from each, so no single animal decides the result.</p>
+<p>I have not yet compared the results with fibers outlined by hand, so I cannot state an accuracy.</p>
+<p>Code: <a href="https://github.com/GOPD050107/myofiber-pipeline">myofiber-pipeline</a> and <a href="https://github.com/GOPD050107/cell-segmentation">cell-segmentation</a></p>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
+</body>
+</html>

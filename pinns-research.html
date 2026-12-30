@@ -1,80 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Battery Discovery via PINNs | David G. Puga</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>Battery material screening | David G. Puga</title>
+<meta name="description" content="A neural network that ranks possible battery cathode materials, with its results and limits.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="project-page">
-    <header>
-        <nav>
-            <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">David G. Puga</a></div>
-            <ul class="nav-links">
-                <li><a href="index.html#portfolio">&larr; Back to Portfolio</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main class="article-container">
-        <article>
-            <header class="article-header">
-                <h1>Physics-Informed Discovery of Battery Materials</h1>
-                <p class="subtitle">Accelerating R&D timelines via Physics-Informed Neural Networks (PINNs).</p>
-            </header>
-
-            <div class="content-grid">
-                <div class="main-content">
-                    <h2>The Challenge</h2>
-                    <p>Standard AI models often predict chemically unstable battery materials because they ignore real-world physics. Conversely, physical trial-and-error discovery is slow, often taking over a decade to bring a new material to market.</p>
-
-                    <h2>The Methodology</h2>
-                    <p>I developed a machine learning framework that embeds fundamental thermodynamic laws directly into the training process. This constrains the neural network to produce highly accurate, physically viable predictions.</p>
-                    
-                    <ol style="margin-bottom: 2rem;">
-                        <li><strong>Physics-Based Features:</strong> Curated 29,377 compounds from the Materials Project using 22 distinct material descriptors.</li>
-                        <li><strong>Physics-Informed Core:</strong> Constrained predictions using Volumetric Energy Density (VED) principles.</li>
-                        <li><strong>Neural Network Prediction:</strong> Trained a Feed-Forward Neural Network to predict VED with high fidelity.</li>
-                    </ol>
-
-                    <h2>The Discovery</h2>
-                    <p>The framework achieved near-perfect predictive accuracy (R² of 0.9989). This allowed us to digitally screen 500,000 hypothetical compositions in under 15 minutes.</p>
-                    
-                    <div style="margin: 2rem 0; text-align: center;">
-                        <img src="assets/pinn-parity-plot.png" alt="Predicted vs Actual VED Parity Plot" style="max-width: 100%; border-radius: 8px;">
-                    </div>
-
-                    <h3>High-Performance Candidate</h3>
-                    <p>The high-throughput screening successfully identified a promising, high-energy candidate for chemical modification.</p>
-
-                    <blockquote style="background-color: var(--light-gray); padding: 1.5rem; border-left: 4px solid var(--accent-color); margin: 2rem 0;">
-                        <strong>Novel Discovery:</strong><br>
-                        Co-doped spinel: <strong>Co₀.₀₄Li₁.₀₅Ni₀.₅₄Mn₁.₅₁O₄.₀₅</strong><br>
-                        Predicted VED: <strong>238.2 Wh/L</strong>
-                    </blockquote>
-                </div>
-
-                <aside class="sidebar">
-                    <div class="sidebar-box">
-                        <h3>Project Details</h3>
-                        <p><strong>Tools:</strong> Python (PyTorch)</p>
-                        <p><strong>Database:</strong> Materials Project API</p>
-                        <p><strong>Speed:</strong> 500k compounds / 15 mins</p>
-                    </div>
-                </aside>
-            </div>
-        </article>
-
-        <section class="download-container">
-            <h3>Full Research Manuscript</h3>
-            <p>Review the complete computational framework and stability analysis.</p>
-            <a href="assets/Manuscript.pdf" class="btn-download" download>Download Manuscript (PDF)</a>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 David G. Puga. All rights reserved.</p>
-    </footer>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap article">
+<h1>Battery material screening</h1>
+<p>There are far too many possible battery materials to make or simulate them all. I trained a neural network to rank them, so that slower methods can start with the best candidates.</p>
+<p>It learned from 29,377 compounds in the Materials Project database. It then ranked 500,000 new compositions in under 15 minutes. Spinels with a small amount of cobalt came out on top.</p>
+<figure><img src="assets/pinn-training.png" alt="Training curves, predicted against calculated values, and error histogram"><figcaption>Training history, and predicted against calculated energy density.</figcaption></figure>
+<p>The predictions match calculated values closely (R² = 0.9989). They have not been compared with real batteries, and none of the materials has been made.</p>
+<p>I did this work with Dr. Kun Wang through the NSF Energy Storage Engine.</p>
+<p><a href="https://gopd050107.github.io/assets/Manuscript.pdf">Manuscript draft (PDF, April 2026)</a></p>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
 </body>
 </html>

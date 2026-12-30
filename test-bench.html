@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pulse test bench | David G. Puga</title>
+<meta name="description" content="A bench design that produces a repeatable artificial pulse for testing pressure sensors, with a heated block module.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap article">
+<h1>Pulse test bench</h1>
+<p>Pressure sensors are hard to test early. People change from day to day, and simple fixtures do not pulse. This bench is meant to give the same pulse every time.</p>
+<figure><img src="assets/bench-pump.jpg" alt="CAD model: motor and piston pump on the right, clear chamber in the center, valve and open reservoir on the left"><figcaption>Right to left: motor and piston pump, compliance chamber, needle valve, reservoir.</figcaption></figure>
+<h2>How it works</h2>
+<p>A stepper motor drives a piston pump, which makes a pulse I can program. The chamber sets how stiff the “arteries” are, and the needle valve sets how much they resist flow. The controller has a hardware safety cutoff.</p>
+<h2>Heated block</h2>
+<p>A second module imitates the heat load of an airway.</p>
+<figure><img src="assets/bench-heated-block.jpg" alt="CAD model of a rectangular block with four tubes and two probes, beside a black electronics box"><figcaption>The heated block and its electronics box.</figcaption></figure>
+<h2>Status</h2>
+<p>The design is in CAD and has not been built. I started it because <a href="bp-monitor.html">PulseSleeve</a> needs a load I can set and repeat.</p>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
+</body>
+</html>

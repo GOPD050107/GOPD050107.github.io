@@ -1,62 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Computational Spectroscopy | David G. Puga</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>Infrared spectra of okra | David G. Puga</title>
+<meta name="description" content="A small analysis of six infrared spectra of okra mucilage.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="project-page">
-    <header>
-        <nav>
-            <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">David G. Puga</a></div>
-            <ul class="nav-links">
-                <li><a href="index.html#portfolio">&larr; Back to Portfolio</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main class="article-container">
-        <article>
-            <header class="article-header">
-                <h1>Computational Analysis of FTIR Spectra</h1>
-                <p class="subtitle">Identifying mathematical patterns in complex chemical data via PCA.</p>
-            </header>
-
-            <div class="content-grid">
-                <div class="main-content">
-                    <h2>The Challenge</h2>
-                    <p>Interpreting FTIR data is difficult due to overlapping peaks that obscure individual component quantification. I utilized a computational approach to identify underlying mathematical patterns and sort samples automatically.</p>
-
-                    <h2>1. Principal Component Analysis (PCA)</h2>
-                    <p>The PCA algorithm successfully sorted samples into distinct, non-random clusters. The primary variance (PC1) accounts for 88.60% of the data and perfectly separates "Seed" samples from "Pericarp" samples, validating the preprocessing pipeline.</p>
-
-                    <div class="image-wrapper" style="text-align: center;">
-                        <img src="assets/spectro-pca-cluster.png" alt="PCA Cluster Plot" style="max-width: 100%; border-radius: 8px;">
-                        <p class="image-caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Fig 1: PCA clustering showing perfect separation of botanical tissue types.</p>
-                    </div>
-
-                    <h2>2. Predictive Modeling</h2>
-                    <p>Beyond sorting, the next phase involves teaching the model to predict physical values, such as Polysaccharide Yield and Antibacterial Inhibition (MIC), bridging the gap between raw spectral data and lab results.</p>
-                </div>
-
-                <aside class="sidebar">
-                    <div class="sidebar-box">
-                        <h3>Data Stack</h3>
-                        <ul class="clean-list">
-                            <li>Python (SciPy, Scikit-learn)</li>
-                            <li>Baseline Correction (ALS)</li>
-                            <li>Signal Processing</li>
-                        </ul>
-                    </div>
-                </aside>
-            </div>
-        </article>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 David G. Puga. All rights reserved.</p>
-    </footer>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap article">
+<h1>Infrared spectra of okra</h1>
+<p>I compared infrared spectra of okra mucilage from three varieties, using seed and pod wall samples. The peaks overlap, so I used principal component analysis to find the differences.</p>
+<figure><img src="assets/spectro-pca-cluster.png" alt="Two scatter plots and a bar chart from the analysis"><figcaption>Middle plot: seed samples fall on the left and pod wall samples on the right.</figcaption></figure>
+<p>Seed and pod wall separated clearly, but the varieties did not. With only six spectra, this is a pattern to follow up and not a proven result.</p>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
 </body>
 </html>

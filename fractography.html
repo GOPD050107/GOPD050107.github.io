@@ -1,72 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qualitative Fractography | David G. Puga</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<title>Fracture surfaces | David G. Puga</title>
+<meta name="description" content="Labeled microscope images of broken glass and ceramic, and what the marks show.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="project-page">
-    <header>
-        <nav>
-            <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">David G. Puga</a></div>
-            <ul class="nav-links">
-                <li><a href="index.html#portfolio">&larr; Back to Portfolio</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main class="article-container">
-        <article>
-            <header class="article-header">
-                <h1>Qualitative Fractography: Failure Analysis</h1>
-                <p class="subtitle">Optical microscopy analysis of fracture principles in glass and ceramics.</p>
-            </header>
-
-            <div class="content-grid">
-                <div class="main-content">
-                    <h2>The Analysis</h2>
-                    <p>This study analyzed the fractography features of glass, ceramics, and polycrystalline materials to establish core failure principles. By examining how microstructural properties dictate fracture patterns, we identified the influence of material homogeneity on crack propagation.</p>
-
-                    <div class="image-wrapper" style="text-align: center; margin-bottom: 3rem;">
-                        <img src="assets/fracto-sketch.png" alt="Technical sketch of fracture propagation" style="max-width: 100%; border-radius: 8px;">
-                        <p class="image-caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Fig 1: Technical sketch illustrating crack propagation from the origin through the mirror, mist, and hackle regions.</p>
-                    </div>
-
-                    <h2>1. Amorphous vs. Crystalline Behavior</h2>
-                    <p>Glass samples exhibited uniform, predictable fracture behavior with clear shiny surfaces. In contrast, polycrystalline and ceramic materials showed complex microstructures that resulted in rougher, irregular fracture surfaces and diffuse hackle lines.</p>
-
-                    <div class="image-wrapper" style="text-align: center; margin-bottom: 3rem;">
-                        <img src="assets/fracto-glass-micrograph.png" alt="Glass Rod Fractography" style="max-width: 100%; border-radius: 8px;">
-                        <p class="image-caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Fig 2: Optical micrograph of a glass rod showing clear origin and radiating hackle lines.</p>
-                    </div>
-
-                    <h2>2. Stress Concentration</h2>
-                    <p>Sample geometry proved critical in fracture initiation. Observations confirmed that sharp corners act as stress concentrators, initiating propagation paths that fundamentally alter the loading of the crystal structure.</p>
-
-                    <div class="image-wrapper" style="text-align: center;">
-                        <img src="assets/fracto-ceramic-micrograph.png" alt="Ceramic Square Rod Failure" style="max-width: 100%; border-radius: 8px;">
-                        <p class="image-caption" style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Fig 3: Comparative analysis of irregular fracture surfaces in ceramic square rods.</p>
-                    </div>
-                </div>
-
-                <aside class="sidebar">
-                    <div class="sidebar-box">
-                        <h3>Tools Used</h3>
-                        <ul class="clean-list">
-                            <li>Olympus SZ51 Stereo Microscope</li>
-                            <li>Leitz Wild M3Z Microscope</li>
-                            <li>Failure Analysis Protocols</li>
-                        </ul>
-                    </div>
-                </aside>
-            </div>
-        </article>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 David G. Puga. All rights reserved.</p>
-    </footer>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">David G. Puga</a>
+<nav><a href="index.html#projects">Projects</a> <a href="index.html#experience">Experience</a> <a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap article">
+<h1>Fracture surfaces</h1>
+<p>When glass or ceramic breaks, the surface shows where the crack started and which way it went. I examined broken samples under optical and electron microscopes.</p>
+<figure><img src="assets/fracto-glass-labeled.png" alt="Labeled fracture surface of a glass rod"><figcaption>Glass rod. The smooth area is the origin, and the lines spread away from it.</figcaption></figure>
+<figure><img src="assets/fracto-ceramic-micrograph.png" alt="Labeled electron micrograph of a ceramic fracture"><figcaption>Ceramic rod. The grains deflect the crack, so the surface is rougher and harder to read.</figcaption></figure>
+<p>Sharp corners concentrated stress and affected where the fracture began.</p>
+</main>
+<footer id="contact"><div class="wrap">
+<a href="mailto:davidgopuga@gmail.com">davidgopuga@gmail.com</a> <a href="https://www.linkedin.com/in/davidgopuga/">LinkedIn</a> <a href="https://github.com/GOPD050107">GitHub</a>
+</div></footer>
 </body>
 </html>
